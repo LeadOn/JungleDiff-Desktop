@@ -5,13 +5,13 @@
 <h1 align="center">JungleDiff pour ordinateur</h1>
 
 <p align="center">
-  L'application macOS et Windows de <a href="https://junglediff.fr">junglediff.fr</a>, reliée à ton client League of Legends.
+  L'application Windows de <a href="https://junglediff.fr">junglediff.fr</a>, reliée à ton client League of Legends. Bientôt sur macOS.
 </p>
 
 <p align="center">
   <a href="https://github.com/LeadOn/JungleDiff-Desktop/releases/latest"><img src="https://img.shields.io/github/v/release/LeadOn/JungleDiff-Desktop?label=version&color=2f7d5b" alt="Dernière version" /></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-2f7d5b" alt="Windows 10 et 11" />
-  <img src="https://img.shields.io/badge/macOS-11%20et%20plus-2f7d5b" alt="macOS 11 et plus" />
+  <img src="https://img.shields.io/badge/macOS-bient%C3%B4t-8a8a8a" alt="macOS : bientôt" />
 </p>
 
 <p align="center">
@@ -41,15 +41,13 @@ Un navigateur ne peut pas lire le client League of Legends, l'application si.
 | Système | Fichier à prendre |
 |---|---|
 | Windows 10 ou 11 (64 bits) | `JungleDiff_<version>_x64-setup.exe` |
-| macOS 11 ou plus récent | `JungleDiff_<version>_universal.dmg` |
+| macOS 11 ou plus récent | Bientôt disponible |
 
-Ils se trouvent sous **Assets**, dans la [dernière version](https://github.com/LeadOn/JungleDiff-Desktop/releases/latest).
-S'il manque le fichier de ton système, prends-le dans la version la plus récente qui le propose, parmi
-[toutes les versions](https://github.com/LeadOn/JungleDiff-Desktop/releases).
+Il se trouve sous **Assets**, dans la [dernière version](https://github.com/LeadOn/JungleDiff-Desktop/releases/latest).
 
-Les fichiers `latest.json` et `.app.tar.gz` servent aux mises à jour automatiques : tu n'en as pas besoin.
+Le fichier `latest.json` sert aux mises à jour automatiques : tu n'en as pas besoin.
 
-L'application n'est signée ni par Microsoft ni par Apple, ton système t'avertit donc au premier lancement. La marche
+L'application n'est pas signée par Microsoft, Windows t'avertit donc au premier lancement. La marche
 à suivre est dans le [guide d'installation](./docs/installation.md).
 
 ## Mises à jour

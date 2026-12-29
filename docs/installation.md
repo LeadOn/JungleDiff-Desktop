@@ -12,6 +12,8 @@ système.
 
 ## macOS
 
+La version macOS n'est pas encore publiée ici.
+
 1. Ouvre `JungleDiff_<version>_universal.dmg` et glisse JungleDiff dans **Applications**.
 2. Lance l'application. macOS refuse de l'ouvrir la première fois.
 3. Va dans **Réglages Système**, **Confidentialité et sécurité**, tout en bas, et choisis **Ouvrir quand même**.
