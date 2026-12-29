@@ -1,0 +1,12 @@
+# Ce dépôt est public et ne sert qu'à distribuer l'application.
+# Tout est ignoré par défaut : seuls les fichiers listés ici peuvent être commités.
+# Les exécutables vont dans les releases GitHub, jamais dans Git.
+*
+
+!.gitignore
+!.gitattributes
+!README.md
+!assets/
+!assets/*.png
+!docs/
+!docs/*.md
